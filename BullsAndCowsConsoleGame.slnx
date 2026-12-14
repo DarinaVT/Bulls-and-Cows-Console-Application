@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="BullsAndCowsConsoleGame/BullsAndCowsConsoleGame.csproj" />
+  <Project Path="GameTester/GameTester.csproj" />
+  <Project Path="TreeBuilder/TreeBuilder.csproj" />
+</Solution>
